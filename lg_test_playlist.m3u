@@ -2,14 +2,27 @@
 #EXTINF:-1 tvg-id="test1" tvg-name="Big Buck Bunny Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Live TV",Big Buck Bunny (Live Stream)
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 
-#EXTINF:-1 tvg-id="test2" tvg-name="Sintel Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Live TV",Sintel (HLS Stream)
-https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="test2" tvg-name="Tears of Steel Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tears_of_Steel_poster.jpg" group-title="Live TV",Tears of Steel (Live Stream)
+https://test-streams.mux.dev/tos_ismc/main.m3u8
 
-#EXTINF:-1 tvg-id="vod1" tvg-name="Big Buck Bunny Movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Movies",Big Buck Bunny (Full HD Movie)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="test3" tvg-name="BipBop Live" group-title="Live TV",BipBop Test Stream (Live Stream)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/bipbop_4x3_variant.m3u8
 
-#EXTINF:-1 tvg-id="vod2" tvg-name="Tears of Steel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tears_of_Steel_poster.jpg" group-title="Movies",Tears of Steel (Sci-Fi)
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-id="test4" tvg-name="Tears of Steel (Unified)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Tears_of_Steel_poster.jpg" group-title="Live TV",Tears of Steel (Unified Stream)
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 
-#EXTINF:-1 tvg-id="series1" tvg-name="Sintel S01E01" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Series",Sintel S01 E01
-https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-id="vod1" tvg-name="Big Buck Bunny Movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Big_buck_bunny_poster_big.jpg" group-title="Movies",Big Buck Bunny (Trailer)
+https://media.w3.org/2010/05/bunny/trailer.mp4
+
+#EXTINF:-1 tvg-id="vod2" tvg-name="Sintel Movie" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg" group-title="Movies",Sintel (Trailer)
+https://media.w3.org/2010/05/sintel/trailer.mp4
+
+#EXTINF:-1 tvg-id="vod3" tvg-name="Flower" group-title="Movies",Flower (CC0 Sample)
+https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+
+#EXTINF:-1 tvg-id="series1" tvg-name="Jellyfish S01E01" group-title="Series",Jellyfish S01E01
+https://test-videos.co.uk/vids/jellyfish/mp4/h264/720/Jellyfish_720_10s_1MB.mp4
+
+#EXTINF:-1 tvg-id="series2" tvg-name="Jellyfish S01E02" group-title="Series",Jellyfish S01E02
+https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4
+
